@@ -1,106 +1,89 @@
-<!-- HEADER -->
-<div align="center">
+# Anshika Sharma | Portfolio
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Anshika%20Sharma&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=GenAI%20Developer%20%7C%20LLMs%20%C2%B7%20Agents%20%C2%B7%20Computer%20Vision&descSize=18&descAlignY=58" alt="header" width="100%"/>
+A single-page personal portfolio for a GenAI developer. It is one self-contained HTML file with no build step and no framework.
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=I+train+models.+Sometimes+they+train+me+back+%F0%9F%98%85;Building+multi-agent+systems+with+Google+ADK;Shipping+LLM+microservices+with+FastAPI+%2B+Groq;Ex-ISRO+AI+Research+Intern+%F0%9F%9B%B0%EF%B8%8F" alt="Typing SVG" />
-</a>
+## Preview
 
-<br/>
+> Add a screenshot here: save it as `preview.png` in the repo and uncomment the line below.
 
-![Location](https://img.shields.io/badge/Mumbai,_India-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Role](https://img.shields.io/badge/Associate_GenAI_Developer-7c3aed?style=for-the-badge&logo=openai&logoColor=white)
-![Status](https://img.shields.io/badge/Open_to_collaborate-22c55e?style=for-the-badge)
+<!-- ![Portfolio preview](preview.png) -->
 
-</div>
+## Features
 
----
+- **Dark purple theme** with a pixel-art cat in the About section
+- **Sections:** Home, About, Skills, Experience, Projects, Contact
+- **Hero entrance sequence** that plays once on load
+- **Animated cat** that blinks at random and hops on hover or tap
+- **Scroll-drawn timeline** where the line grows and each dot lights up as you reach it
+- **Active nav tracking** with a sliding underline
+- **Expandable project cards** with smooth open and close
+- **Contact form** that opens the visitor's email app with the message filled in
+- **Responsive** layout from phone to desktop
+- **Accessible:** visible keyboard focus, labelled form fields, and all animation turns off when the visitor has "reduce motion" enabled
 
-## 👩‍💻 About Me
+## Tech
 
-```python
-class Anshika:
-    role      = "Associate GenAI Developer @ Logixal"
-    education = "B.Tech CE (AI-ML), CGPA 9.3"
-    past      = ["ISRO SAC (Computer Vision)", "PragetX (AI Intern)"]
-    focus     = ["LLM apps", "Multi-agent systems", "Vision-Language Models"]
-    currently = "Building agents that actually finish the job"
-    
-```
+| Part | Choice |
+|---|---|
+| Markup, styling, logic | HTML, CSS and vanilla JavaScript in one file |
+| Fonts | Sora and Inter via Google Fonts |
+| Art | Pixel cat drawn in SVG by a small script, project banners made with CSS gradients |
+| Dependencies | None |
 
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,docker,redis,postgres,gcp,aws,git,jenkins,opencv&perline=10" alt="skills" />
-
-<br/><br/>
-
-![LLaMA](https://img.shields.io/badge/LLaMA-0467DF?style=flat-square&logo=meta&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white)
-![Vertex AI](https://img.shields.io/badge/Vertex_AI-34A853?style=flat-square&logo=googlecloud&logoColor=white)
-![Qwen VLM](https://img.shields.io/badge/Qwen_VLM-6D28D9?style=flat-square)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-
-</div>
-
----
-
-## 🚀 What I've Built
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🧾 **Review Summarisation Service** | Microservice that turns product reviews into summaries with aspect-based sentiment analysis, cached for low latency | `FastAPI` `Groq` `LLaMA` `Redis` `PostgreSQL` |
-| 🛍️ **Multi-Agent Product Enrichment** | Two-agent pipeline: a Qwen VLM reads product images, a LLaMA 3.2 agent writes descriptions, SEO keywords and usage guides | `Google ADK` `Qwen` `LLaMA 3.2` |
-| 🏥 **Invoice Automation (WhatsApp → Sheets)** | Receives invoices over WhatsApp webhooks, extracts data with OCR + Vertex AI, fills Google Sheets automatically | `n8n` `GCP` `Vertex AI` `Google OCR` |
-| 🌙 **Lunar Terrain 3D Reconstruction** | Stereo image processing on Chandrayaan-2 images to build a 3D map of the lunar surface | `OpenCV` `SGBM` `Python` |
-
-> 🔗 *Add repo links here as you publish each project, for example `[Review Summariser](https://github.com/anshika27092003/repo-name)`.*
-
----
-
-## 🧭 Journey
+## Project structure
 
 ```text
-2021 ─── B.Tech begins (AI-ML) ─ Silver Oak University
-  │
-Feb 2025 ─ AI Research Intern ─ ISRO SAC 🛰️
-  │
-Oct 2025 ─ Software AI Intern ─ PragetX
-  │
-Jun 2026 ─ Associate GenAI Developer ─ Logixal ◀── you are here
+.
+├── index.html     # the whole site (rename from anshika-portfolio.html)
+├── preview.png    # optional screenshot for this README
+└── README.md
 ```
 
----
+## Run locally
 
-## 📊 GitHub Stats
+No install needed.
 
-<div align="center">
+```bash
+git clone https://github.com/anshika27092003/<repo-name>.git
+cd <repo-name>
+open index.html        # macOS
+xdg-open index.html    # Linux
+```
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=anshika27092003&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshika27092003&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="top languages" />
+You can also double-click `index.html` to open it in your browser. An internet connection is needed once for the Google Fonts.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anshika27092003&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="activity graph" width="100%" />
+## Customise
 
-</div>
+All content lives in `index.html`.
 
----
+| To change | Look for |
+|---|---|
+| Name, tagline, intro | the `<header class="hero">` block |
+| About text | the `<section id="about">` block |
+| Skills | the three `.card` blocks under "Skills and technologies" |
+| Jobs | the `.job` cards inside `<div class="tl">` |
+| Projects | the `<article class="card proj">` blocks. Edit the title, text, tags, and the gradient on `.art` |
+| Email and social links | the `#contact` section and the `mailto:` address in the script at the bottom |
+| Colours | the CSS variables at the top of the `<style>` tag (`--accent`, `--bg`, `--surface`, and so on) |
 
-## 📫 Let's Connect
+To link a project to its repo, wrap the card title in an `<a href="...">` tag.
 
-<div align="center">
+## Deploy with GitHub Pages
 
-<a href="https://www.linkedin.com/in/anshika-sharma-4247282b7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:anshika.270903@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+1. Rename the file to `index.html` and push it to a public repo.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, set the source to **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+4. After a minute or two the site is live at `https://anshika27092003.github.io/<repo-name>/`.
 
-<br/><br/>
+Name the repo `anshika27092003.github.io` to get the shorter address `https://anshika27092003.github.io/`.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer" width="100%"/>
+## Notes
 
-</div>
+- The contact form has no backend. It uses a `mailto:` link, so it depends on the visitor having an email app set up. For direct submissions, swap it for a form service such as Formspree.
+- Check the project descriptions before publishing. Some of the work may be client work that you should keep generic.
+
+## Contact
+
+- LinkedIn: [anshika-sharma](https://www.linkedin.com/in/anshika-sharma-4247282b7)
+- GitHub: [@anshika27092003](https://github.com/anshika27092003)
+- Email: anshika.270903@gmail.com
