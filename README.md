@@ -26,7 +26,7 @@ class Anshika:
     past      = ["ISRO SAC (Computer Vision)", "PragetX (AI Intern)"]
     focus     = ["LLM apps", "Multi-agent systems", "Vision-Language Models"]
     currently = "Building agents that actually finish the job"
-    fun_fact  = "I train models. Sometimes they train me back."
+    
 ```
 
 ---
