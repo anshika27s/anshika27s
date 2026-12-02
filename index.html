@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050505">
+<title>Your Name — Full-Stack Developer</title>
+<style>
+:root{
+  --bg:#050505;--panel:#0b0b0f;--panel2:#101015;--purple:#9b5cff;
+  --purple2:#7138d7;--text:#f4f0fb;--muted:#aaa2b8;--line:#24202d;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#090909;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+.site{max-width:1100px;margin:0 auto;background:var(--bg);min-height:100vh;border-left:1px solid #17141c;border-right:1px solid #17141c}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:sticky;top:0;background:rgba(5,5,5,.92);backdrop-filter:blur(12px);z-index:10;border-bottom:1px solid #17141c}
+.logo{font-family:Georgia,serif;font-style:italic;font-weight:bold;color:var(--purple);font-size:19px}
+.navlinks{display:flex;gap:22px;font-size:12px;color:#c9c2d3}
+.navlinks a:hover{color:var(--purple)}
+main{padding:0 7%}
+.hero{min-height:480px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:72px 10% 64px}
+.pill{font-size:10px;letter-spacing:.3px;color:#c8a9ff;background:#24133e;border:1px solid #44247a;border-radius:20px;padding:7px 14px;margin-bottom:18px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:0 0 10px;font-weight:800;letter-spacing:-1.5px}
+h1 span{color:var(--purple)}
+.hero h2{font-size:21px;color:#d8d2df;margin:0 0 18px;font-weight:650}
+.hero p{font-size:13px;line-height:1.8;color:#b8b0c2;max-width:560px;margin:0 auto 24px}
+.actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{border:1px solid #6841a4;border-radius:22px;padding:10px 22px;font-size:12px;font-weight:650;display:inline-block;transition:.2s}
+.btn.primary{background:linear-gradient(110deg,#a45cff,#713bd6);border-color:transparent;color:white;box-shadow:0 5px 20px #713bd633}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.15)}
+.btn.secondary{color:#eee}
+section{padding:32px 0;border-top:1px solid #15131a}
+.section-title{font-size:21px;margin:0 0 22px;font-weight:750;letter-spacing:-.3px}
+.about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center}
+.about-copy p{font-size:12px;line-height:1.9;color:#aaa2b5;margin:0 0 12px}
+.pixel-wrap{display:flex;justify-content:center;align-items:center;min-height:170px}
+.pixel{width:min(220px,100%);height:auto;filter:drop-shadow(0 0 18px #8d4cf655)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill-card{background:linear-gradient(145deg,#111116,#0b0b0e);border:1px solid #24202c;border-radius:10px;padding:17px 16px;min-height:100px}
+.skill-card h3{font-size:12px;margin:0 0 13px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:9px;color:#d7c3ff;border:1px solid #5b3b87;background:#171020;padding:4px 8px;border-radius:12px}
+.timeline{display:grid;gap:13px;position:relative}
+.job{display:grid;grid-template-columns:58px 1fr;gap:14px;align-items:stretch}
+.year{align-self:start;margin-top:17px;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#a65dff,#6c35c9);display:grid;place-items:center;font-size:9px;font-weight:800;box-shadow:0 0 15px #8e4de544}
+.job-card{background:#101014;border:1px solid #211d28;border-radius:9px;padding:16px 18px}
+.job-card h3{font-size:13px;margin:0 0 5px}
+.job-card .role{font-size:10px;color:#b58aff;margin-bottom:8px}
+.job-card p{font-size:11px;line-height:1.7;color:#a9a2b1;margin:0}
+.projects-section{margin:0 -7%;padding:34px 7%;background:#08080a;border-top:1px solid #1d1922;border-bottom:1px solid #1d1922}
+.projects-intro{text-align:center;color:#aaa2b5;font-size:11px;margin:-13px auto 24px;max-width:480px;line-height:1.7}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 16px}
+.project{background:#101015;border:1px solid #282131;border-radius:9px;overflow:hidden;padding-bottom:12px;transition:.2s}
+.project:hover{transform:translateY(-4px);border-color:#7044a7}
+.project-art{height:112px;background:#1b1029;position:relative;overflow:hidden}
+.project-art svg{width:100%;height:100%;display:block}
+.project-content{padding:12px 12px 0}
+.project h3{font-size:12px;margin:0 0 7px}
+.project p{font-size:10px;line-height:1.6;color:#a9a2b1;min-height:46px;margin:0 0 10px}
+.project .tag{font-size:8px;padding:3px 6px}
+.project-link{display:inline-block;margin-top:12px;background:linear-gradient(110deg,#a45cff,#713bd6);padding:6px 14px;border-radius:15px;font-size:9px;font-weight:700}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.contact-form,.contact-info{background:#09090c;border:1px solid #211d28;border-radius:10px;padding:20px}
+.contact-form label{display:block;font-size:10px;color:#c9c1d3;margin:0 0 7px}
+.contact-form input,.contact-form textarea{width:100%;background:#050507;border:1px solid #53377d;border-radius:5px;padding:10px;color:white;font:inherit;font-size:11px;margin-bottom:13px;outline:none}
+.contact-form input:focus,.contact-form textarea:focus{border-color:#a45cff;box-shadow:0 0 0 2px #9b5cff22}
+.contact-form textarea{min-height:85px;resize:vertical}
+.contact-form button{border:0;cursor:pointer;width:100%;background:linear-gradient(110deg,#a45cff,#713bd6);color:white;padding:10px;border-radius:20px;font-weight:700;font-size:11px}
+.contact-info p{font-size:11px;line-height:1.8;color:#aaa2b5;margin:0 0 18px}
+.contact-info h3{font-size:12px;margin:20px 0 10px}
+.socials{display:flex;gap:9px;flex-wrap:wrap}
+.socials a{width:30px;height:30px;display:grid;place-items:center;border:1px solid #54377c;border-radius:7px;color:#c9a7ff;font-size:12px}
+footer{text-align:center;padding:24px 10px;color:#746d7d;font-size:10px;border-top:1px solid #17141c}
+@media(max-width:700px){
+ nav{padding:0 5%;height:58px}.navlinks{gap:11px;font-size:10px}
+ main{padding:0 6%}.hero{min-height:410px;padding:65px 2% 55px}
+ .about-grid{grid-template-columns:1fr}.pixel-wrap{min-height:130px}.pixel{width:170px}
+ .skills{grid-template-columns:1fr 1fr}.project-grid{grid-template-columns:1fr 1fr}
+ .projects-section{margin:0 -6%;padding:30px 6%}.contact-grid{grid-template-columns:1fr}
+}
+@media(max-width:430px){
+ .navlinks{gap:8px;font-size:9px}.logo{font-size:16px}
+ .skills,.project-grid{grid-template-columns:1fr}
+ .project-art{height:145px}.job{grid-template-columns:45px 1fr}.year{width:34px;height:34px}
+}
+</style>
+</head>
+<body>
+<div class="site">
+<nav>
+  <a class="logo" href="#">yourname.dev</a>
+  <div class="navlinks">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Blog</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+<main>
+<header class="hero" id="home">
+  <div class="pill">Available for new projects</div>
+  <h1>Hey!, I am <span>Your Name</span></h1>
+  <h2>Full-Stack Developer</h2>
+  <p>I craft beautiful, functional digital experiences that bring ideas to life. Specializing in modern web development and user-centered design.</p>
+  <div class="actions"><a class="btn primary" href="#projects">View My Work</a><a class="btn secondary" href="#contact">Get in Touch</a></div>
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about-grid">
+    <div class="about-copy">
+      <p>I'm a passionate creative developer and designer with over 4.9 years of experience building digital products that solve real problems. I believe in the power of great design and clean code to make the web a better place.</p>
+      <p>When I'm not coding, you'll find me exploring new design trends, learning new technologies, or working on side projects that challenge my knowledge and creativity.</p>
+      <p>I'm always excited to work on projects that challenge me to grow and learn something new.</p>
+    </div>
+    <div class="pixel-wrap">
+      <svg class="pixel" viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+        <g fill="#9b63e8"><path d="M58 72h16V56h16V40h16v16h16V24h16v16h16V56h16v16h16v16h16v16h-16v16h-16v16h-16v16h-16v-16h-16v16h-16v-16H90v-16H74v-16H58z"/>
+        <path d="M42 88h16v16H42zm16 32h16v16H58zm32 16h16v16H90zm80-80h16v16h-16zM130 8h8v8h-8zM202 34h8v8h-8zM28 54h8v8h-8z"/>
+        <path d="M188 145h8v8h-8zm16-8h8v8h-8zm-8 16h8v8h-8z" opacity=".7"/></g>
+        <g fill="none" stroke="#8050d2" stroke-width="3"><circle cx="210" cy="32" r="8"/><path d="M30 30l8-8m-8 0l8 8M194 162l14 14m0-14l-14 14"/></g>
+        <g fill="#b88cff"><rect x="82" y="74" width="8" height="8"/><rect x="146" y="58" width="8" height="8"/><rect x="162" y="106" width="8" height="8"/><rect x="106" y="138" width="8" height="8"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Skills &amp; Technologies</h2>
+  <div class="skills">
+    <div class="skill-card"><h3>Developer</h3><div class="tags"><span class="tag">Python</span><span class="tag">C#</span><span class="tag">TypeScript</span><span class="tag">Angular</span><span class="tag">Next.js</span></div></div>
+    <div class="skill-card"><h3>Developer</h3><div class="tags"><span class="tag">React</span><span class="tag">.NET API</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">SQL</span></div></div>
+    <div class="skill-card"><h3>Developer</h3><div class="tags"><span class="tag">Azure</span><span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">Jira</span><span class="tag">Git</span></div></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="section-title">Experience</h2>
+  <div class="timeline">
+    <div class="job"><div class="year">2022</div><div class="job-card"><h3>PMO – Capgemini</h3><div class="role">Project Management Office</div><p>Managing project governance, delivery operations, financial tracking, resource coordination and stakeholder reporting across a portfolio of onshore projects.</p></div></div>
+    <div class="job"><div class="year">2021</div><div class="job-card"><h3>RPA Developer</h3><div class="role">Automation Anywhere</div><p>Developed automation workflows and supported process automation initiatives, building a foundation in software development and technology delivery.</p></div></div>
+  </div>
+</section>
+
+<div class="projects-section" id="projects">
+  <h2 class="section-title" style="text-align:center">My Projects</h2>
+  <p class="projects-intro">A collection of projects I've worked on, ranging from web applications to mobile apps and everything in between.</p>
+  <div class="project-grid">
+    <article class="project"><div class="project-art"><svg viewBox="0 0 300 130" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g1"><stop stop-color="#271047"/><stop offset="1" stop-color="#9b63e8"/></linearGradient></defs><rect width="300" height="130" fill="url(#g1)"/><path d="M0 100L60 40l40 48 45-65 70 77 40-40 45 50v20H0" fill="#c19aff" opacity=".65"/><circle cx="230" cy="28" r="17" fill="#e3cfff" opacity=".8"/><path d="M20 115l25-30 22 30m60 0l28-42 28 42" stroke="#e2caff" stroke-width="5" fill="none"/></svg></div><div class="project-content"><h3>Payroll Management</h3><p>Full-stack payroll system with employee management and automated deployment.</p><div class="tags"><span class="tag">Angular</span><span class="tag">.NET</span><span class="tag">PostgreSQL</span></div><a class="project-link" href="#">View Details</a></div></article>
+    <article class="project"><div class="project-art"><svg viewBox="0 0 300 130" preserveAspectRatio="xMidYMid slice"><rect width="300" height="130" fill="#241039"/><path d="M0 105L70 25l50 70 60-75 55 70 65-45v85H0" fill="#8e56d9"/><g fill="#d4b5ff"><circle cx="65" cy="35" r="12"/><circle cx="190" cy="28" r="7"/><rect x="130" y="70" width="13" height="13"/></g></svg></div><div class="project-content"><h3>Recommendation System</h3><p>Customer behavior analysis and personalized product recommendations.</p><div class="tags"><span class="tag">Python</span><span class="tag">Neo4j</span><span class="tag">MongoDB</span></div><a class="project-link" href="#">View Details</a></div></article>
+    <article class="project"><div class="project-art"><svg viewBox="0 0 300 130" preserveAspectRatio="xMidYMid slice"><rect width="300" height="130" fill="#160e25"/><path d="M0 90l50-45 45 40 50-60 50 70 45-35 60 45v25H0" fill="#9c6ae5"/><path d="M40 100h220" stroke="#d9bfff" stroke-width="4"/><circle cx="150" cy="35" r="14" fill="#d8c1ff"/></svg></div><div class="project-content"><h3>E-commerce Return Prediction</h3><p>Machine learning model to predict product returns using transaction data.</p><div class="tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">ML</span></div><a class="project-link" href="#">View Details</a></div></article>
+    <article class="project"><div class="project-art"><svg viewBox="0 0 300 130" preserveAspectRatio="xMidYMid slice"><rect width="300" height="130" fill="#1b102b"/><path d="M0 110L70 45l40 50 55-65 55 68 40-35 40 40v27H0" fill="#8451ca"/><g fill="#cdaeff"><rect x="95" y="20" width="10" height="10"/><rect x="200" y="25" width="10" height="10"/><circle cx="245" cy="25" r="6"/></g></svg></div><div class="project-content"><h3>AI-Powered RAG Chatbot</h3><p>Question-answering assistant using document retrieval and large language models.</p><div class="tags"><span class="tag">Python</span><span class="tag">LLM</span><span class="tag">Qdrant</span></div><a class="project-link" href="#">View Details</a></div></article>
+    <article class="project"><div class="project-art"><svg viewBox="0 0 300 130" preserveAspectRatio="xMidYMid slice"><rect width="300" height="130" fill="#211032"/><path d="M0 100l55-70 45 60 55-45 55 60 40-45 50 50v20H0" fill="#a477e8"/><path d="M80 20l15 15-15 15-15-15zm130 5l12 12-12 12-12-12z" fill="#e0caff"/></svg></div><div class="project-content"><h3>Computer Vision Projects</h3><p>Image recognition and classification using deep learning architectures.</p><div class="tags"><span class="tag">YOLO</span><span class="tag">TensorFlow</span><span class="tag">OpenCV</span></div><a class="project-link" href="#">View Details</a></div></article>
+    <article class="project"><div class="project-art"><svg viewBox="0 0 300 130" preserveAspectRatio="xMidYMid slice"><rect width="300" height="130" fill="#170d25"/><path d="M0 105l45-50 45 35 55-65 60 75 40-35 55 45v20H0" fill="#8b58d2"/><g stroke="#d7bbff" stroke-width="3" fill="none"><rect x="100" y="28" width="100" height="60" rx="5"/><path d="M120 45h60m-60 14h42m-42 14h50"/></g></svg></div><div class="project-content"><h3>Web Applications</h3><p>Modern web applications with responsive interfaces and backend integrations.</p><div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Azure</span></div><a class="project-link" href="#">View Details</a></div></article>
+  </div>
+</div>
+
+<section id="contact">
+  <h2 class="section-title" style="text-align:center">Let's Work Together</h2>
+  <div class="contact-grid">
+    <form class="contact-form" action="mailto:YOUR_EMAIL" method="post" enctype="text/plain">
+      <label for="name">Name</label><input id="name" name="Name" placeholder="Your name" required>
+      <label for="email">Email</label><input id="email" name="Email" type="email" placeholder="your@email.com" required>
+      <label for="message">Message</label><textarea id="message" name="Message" placeholder="Tell me about your project..." required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <div class="contact-info">
+      <p>I'm always open to discussing new opportunities, creative projects, or partnerships. Whether you have a specific project in mind or just want to explore possibilities, I'd love to hear from you!</p>
+      <h3>My Socials</h3>
+      <div class="socials"><a href="https://github.com/YOUR_USERNAME" aria-label="GitHub">GH</a><a href="YOUR_LINKEDIN_URL" aria-label="LinkedIn">in</a><a href="mailto:YOUR_EMAIL" aria-label="Email">@</a><a href="#" aria-label="Portfolio">↗</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>Designed with <span style="color:#a45cff">♥</span> · Your Name · 2026</footer>
+</div>
+</body>
+</html>
