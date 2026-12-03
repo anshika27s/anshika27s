@@ -173,7 +173,6 @@ I'm passionate about building practical AI applications that bridge the gap betw
 
 
 <a href="mailto:anshika.270903@gmail.com"><img src="https://img.shields.io/badge/Email-anshika.270903%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/anshika27092003"><img src="https://img.shields.io/badge/GitHub-anshika27092003-181717?style=for-the-badge&logo=github" /></a>
 <a href="https://www.linkedin.com/in/anshika-sharma-4247282b7"><img src="https://img.shields.io/badge/LinkedIn-Anshika%20Sharma-0A66C2?style=for-the-badge&logo=linkedin" /></a>
 
 <br/><br/>
